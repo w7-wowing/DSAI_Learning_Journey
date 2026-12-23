@@ -1,7 +1,6 @@
-#This is my path to learn to use GitHub and AI from 0 to 0.1
-#Thanks to my dear teacher -- My sister, Gemini, YouTube and Bilibili 🙏
+This is my path to learn to use GitHub and AI from 0 to 0.1 
 
-
+Thanks to my dear teacher -- My sister, Gemini, YouTube and Bilibili 🙏
 # 🚀 Data Science & AI Analytics Learning Journey
 
 Welcome to my daily learning repository! I am documenting my hands-on practice in **SQL, Data Visualization, Data Pipelines, and AI-Powered Analytics (LLM, RAG, AI Agents, MCP)** to bridge the gap between academic fundamentals and production data workflows.
