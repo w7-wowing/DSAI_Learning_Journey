@@ -1,6 +1,5 @@
-# DSAI_Learning_Journey
-My path to learn to use GitHub and AI from 0 to 0.1
-Thanks to my dear teacher -- My sister, Gemini, YouTube and Bilibili 🙏
+#This is my path to learn to use GitHub and AI from 0 to 0.1
+#Thanks to my dear teacher -- My sister, Gemini, YouTube and Bilibili 🙏
 
 
 # 🚀 Data Science & AI Analytics Learning Journey
