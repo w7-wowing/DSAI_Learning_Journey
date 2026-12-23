@@ -1,6 +1,6 @@
 This is my path to learn to use GitHub and AI from 0 to 0.1 
 
-Thanks to my dear teacher -- My sister, Gemini, YouTube and Bilibili 🙏
+Thanks to my dear teacher -- Gemini, YouTube and Bilibili 🙏
 # 🚀 Data Science & AI Analytics Learning Journey
 
 Welcome to my daily learning repository! I am documenting my hands-on practice in **SQL, Data Visualization, Data Pipelines, and AI-Powered Analytics (LLM, RAG, AI Agents, MCP)** to bridge the gap between academic fundamentals and production data workflows.
@@ -19,6 +19,7 @@ dsai-learning-journey/
 ├── 02-bi-dashboard/           # Dashboard screenshots, metrics definitions & workbooks
 ├── 03-ai-analytics-rag-mcp/   # LLM API, Prompting, Agent & MCP experiments
 └── daily-logs/                # Short daily reflections & key takeaways
+```
 
 ## 📅 14-Day Sprint Progress Log
 
